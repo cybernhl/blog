@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+
+# IDE files (IntelliJ/Android Studio)
+.idea/
+*.iml
+
+# Hugo temporary folders
+public/
+resources/
+.hugo_build.lock
+hugo_stats.json
+
+# Executables
+hugo.exe
+hugo

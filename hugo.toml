@@ -1,0 +1,15 @@
+baseURL = 'https://cybernhl.github.io/blog/'
+defaultContentLanguage = 'zh-tw'
+title = 'Neo`s 研究日誌'
+theme = 'hugo-book'
+
+# 修正子目錄資源載入
+canonifyURLs = true
+relativeURLs = false
+
+[params]
+  BookTitle = 'Neo`s 研究日誌'
+  BookRepo = 'https://github.com/cybernhl/blog'
+  BookSection = '*'
+  # 修正參數名稱（Hugo Book 使用小寫開頭）
+  bookAnchor = false
